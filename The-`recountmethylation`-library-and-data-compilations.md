@@ -1,39 +1,26 @@
-The [`recountmethylation`](https://bioconductor.org/packages/release/bioc/html/recountmethylation.html) Bioconductor library supports access and analysis of large compilations of public DNAm array data from NCBI's Gene Expression Omnibus (GEO) repository ([*URL: https://www.ncbi.nlm.nih.gov/geo/*](https://www.ncbi.nlm.nih.gov/geo/)). 
+The [`recountmethylation`](https://bioconductor.org/packages/release/bioc/html/recountmethylation.html) Bioconductor library supports access and analysis of large compilations of public DNAm array data from NCBI's Gene Expression Omnibus/GEO DataSets (GEO/GDS) repository ([*URL: https://www.ncbi.nlm.nih.gov/geo/*](https://www.ncbi.nlm.nih.gov/geo/)). 
 
 Support for compilation access takes the form of the `getdb` function set, which allows for compilations of either the `HM450k` or `EPIC` platform to be downloaded. The `getrg()` function allows subsets of the `h5 rg` datasets to be converted into `RGChannelSet` objects. The `gds_idat2rg()` function allows raw sample data, in the form of paired "IDAT" files, to be downloaded from GEO/GDS and loaded into a new `RGChannelSet` in memory.
 
+# Determine which data compilation to download
+
 After deciding on your DNAm array platform of interest (e.g. either HM450k, EPIC, or both), you can decide which data compilation to download from the server ([*URL: https://recount.bio/data/*](https://recount.bio/data/)). The `recountmethylation` compilations include one of 2 types of data format; either `HDF5`/`h5` or `HDF5-SummarizedExperiment`/`h5se`. R/Bioconductor users should use the `h5se` objects, which use `DelayedArray` technology for rapid queries and caching. Non-R users should access `h5` dataset files with their `HDF5`-supporting library of choice. Next, determine whether you need the raw data or normalized data. The raw data includes red/green signals as `RGChannelSet`/`rg` objects, or the `MethylSet`/`gm` objects, whereas the normalized data includes the `GenomicRatioSet`/`gr` objects.
 
+# Data compilation history
 
-# Precendence for this work
+* Marmal-aid (2013) -- HM450k/HM27k dataset.
 
-## Previous compilations
+* `recountmethylation`, March 2019 -- ~35,360 HM450k samples
 
-Maramal-aid (Lowe & Rakyan 2013) -- maintained from 2013, an initial compilation combining HM27k and HM450k samples from GEO
+* `recountmethylation`, November 2020 -- ~62,000 samples, including ~51,000 HM450k and ~12,000 EPIC
 
-* Note the package is being actively maintained -- [this presentation](https://bioconductor.org/packages/release/bioc/vignettes/DelayedArray/inst/doc/03-DelayedArray_HDF5Array_update.pdf) describes a recent update
 
-* See the [Bioc2020 workshop](https://www.youtube.com/watch?v=Ew_3RdtszBs) by Pete Hickey
-
-* Implemented in [`HDF5Array`](http://bioconductor.org/packages/release/bioc/html/HDF5Array.html) library
-
-* Support for `DelayedArray` objects is increasing but not ubiquitous, meaning occasional workarounds are needed (see cheatsheet).
-
-# What we've done
-
-Manuscript
 
 * NAR GAB -- versions of these analyses are reproduced in package [Data Analyses vignette.](https://www.bioconductor.org/packages/devel/bioc/vignettes/recountmethylation/inst/doc/recountmethylation_data_analyses.html)
 
-Previous data freezes
+# What's next
 
-* (March 2019) 35,360 HM450K samples
-
-* (November 2020) 62,000+ samples; 51,000 HM450k + 12,000 EPIC
-
-# What we're working towards
-
-Empowering every researcher to maintain their own, custom, data synchronizations
+I've developed a Snakemake workflow, called `recountmethylation_instance`, to allow any epigenetics researcher to create their own *de novo* data freeze, and to use automation to repeatedly ingest new samples into data compilations over time. This workflow features an improved and automated method to learn metadata from Regular Expression rules, and makes use of the [`recountmethylation.server`](https://github.com/metamaden/recountmethylation_server) (Python) and [`recountmethylation.pipeline`](https://github.com/metamaden/recountmethylation.pipeline) (R) resources to download, manager, harmonize, and compile public DNAm array data from either the HM450k or EPIC platform. This approach is more sustainable and useful than comprehensive data freezes, as researchers will be able to target their samples of interest and process the DNAm and metadata to their preferences.
 
 * [`recountmethylation_instance`](https://github.com/metamaden/recountmethylation_instance) -- Snakemake workflow implementing the server and pipeline to produce the full data compilations
 
