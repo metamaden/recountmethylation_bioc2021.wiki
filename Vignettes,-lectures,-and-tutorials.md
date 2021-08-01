@@ -1,6 +1,18 @@
-# Bioc2020
+# Vignettes
 
-* [*Workshop 100: Public data resources in Bioconductor*](https://www.youtube.com/watch?v=wxY1I08Fz2o&list=PLdl4u5ZRDMQSENJBo6k_wcA27gtydm-bz&index=4) -- (presenters: Levi Waldron, Sean Davis, Benjamin Haibe-Kains) The goal of this workshop is to introduce Bioconductor packages for finding, accessing, and using large-scale public data resources including the Gene Expression Omnibus, Sequence Read Archive, the Genomic Data Commons, and Bioconductor-hosted curated data resources for metagenomics, pharmacogenomics, and The Cancer Genome Atlas.
+* [*recountmethylation User’s Guide*](https://bioconductor.org/packages/release/bioc/vignettes/recountmethylation/inst/doc/recountmethylation_users_guide.html) -- (Author: Sean Maden) Summary of the content and use of the `recountmethylation` data compilations, including small examples and troubleshooting.
+
+* [*Data Analyses (`recountmethylation`)*](https://bioconductor.org/packages/release/bioc/vignettes/recountmethylation/inst/doc/recountmethylation_data_analyses.html) -- (Author: Sean Maden) Example analyses using compiled DNAm and harmonized sample metadata.
+
+* [*SummarizedExperiment for Coordinating Experimental Assays, Samples, and Regions of Interest*](https://bioconductor.org/packages/release/bioc/vignettes/SummarizedExperiment/inst/doc/SummarizedExperiment.html) -- (authors: Martin Morgan, Valerie Obenchain, Jim Hester, Hervé Pagès) Introduction to `SummarizedExperiment` container and its use.
+
+# Presentations and lectures
+
+* [*Working with large arrays in R*](https://bioconductor.org/packages/release/bioc/vignettes/DelayedArray/inst/doc/01-Working_with_large_arrays.pdf) -- (presenter: Herve Pages) Introduction to `DelayedArray` objects and best practices.
+
+* [*`DelayedArray` / `HDF5Array` update*](https://bioconductor.org/packages/release/bioc/vignettes/DelayedArray/inst/doc/03-DelayedArray_HDF5Array_update.pdf) -- (presenter: Herve Pages) Overview of updates and new features for `DelayedArray` objects.
+
+* [*Public data resources in Bioconductor*](https://www.youtube.com/watch?v=wxY1I08Fz2o&list=PLdl4u5ZRDMQSENJBo6k_wcA27gtydm-bz&index=4) -- (presenters: Levi Waldron, Sean Davis, Benjamin Haibe-Kains) The goal of this workshop is to introduce Bioconductor packages for finding, accessing, and using large-scale public data resources including the Gene Expression Omnibus, Sequence Read Archive, the Genomic Data Commons, and Bioconductor-hosted curated data resources for metagenomics, pharmacogenomics, and The Cancer Genome Atlas.
 
 * [*Effectively using the DelayedArray framework to support the analysis of large datasets*](https://www.youtube.com/watch?v=Ew_3RdtszBs&t=236s) -- (presenter: Peter Hickey) This workshop was recorded for BioC 2020. [Workshop material]
 
