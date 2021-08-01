@@ -1,3 +1,5 @@
+# Infinium Methylation450K BeadChip (EPIC) platform
+
 The HM450k platform, introduced in 2011, uses BeadChip array probes to assay CpG loci at about 480,000 sites in the human genome. Targeted loci are typically located in or near CG islands and gene regions. About 93% of this array's probes were included in the newer and larger EPIC platform (below).
 
 * [*Product description*](https://www.illumina.com/content/dam/illumina-marketing/documents/products/datasheets/datasheet_humanmethylation450.pdf)
