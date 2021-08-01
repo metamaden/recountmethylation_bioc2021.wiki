@@ -4,7 +4,7 @@
 
 # Object classes 
 
-* [`Summarized Experiment`](https://bioconductor.org/packages/release/bioc/html/SummarizedExperiment.html) -- SummarizedExperiment container
+* [`Summarized Experiment`](https://bioconductor.org/packages/release/bioc/html/SummarizedExperiment.html) -- `SummarizedExperiment` container
 
 * [`DelayedArray`](https://bioconductor.org/packages/release/bioc/html/DelayedArray.html) -- A unified framework for working transparently with on-disk and in-memory array-like datasets
 
