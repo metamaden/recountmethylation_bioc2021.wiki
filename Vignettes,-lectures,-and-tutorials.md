@@ -8,6 +8,9 @@
 
 * [*SummarizedExperiment for Coordinating Experimental Assays, Samples, and Regions of Interest*](https://bioconductor.org/packages/release/bioc/vignettes/SummarizedExperiment/inst/doc/SummarizedExperiment.html) -- (authors: Martin Morgan, Valerie Obenchain, Jim Hester, Hervé Pagès) Introduction to `SummarizedExperiment` container and its use.
 
+* [*Effectively using the DelayedArray framework to support the analysis of large datasets
+*](https://petehaitch.github.io/BioC2020_DelayedArray_workshop/articles/Effectively_using_the_DelayedArray_framework_for_users.html) -- (author: Peter Hickey) Materials and vignette for a Bioc2020 workshop showing how to implement `DelayedArray`.
+
 * [*Implementing A DelayedArray Backend*](https://bioconductor.org/packages/release/bioc/vignettes/DelayedArray/inst/doc/02-Implementing_a_backend.html) -- (author: Herve Pages) Detailed dive into how `DelayedArray` is implemented in practice.
 
 # Presentations and lectures
