@@ -14,13 +14,16 @@ After deciding on your DNAm array platform of interest (e.g. either HM450k, EPIC
 
 * `recountmethylation`, November 2020 -- ~62,000 samples, including ~51,000 HM450k and ~12,000 EPIC
 
-
-
 * NAR GAB -- versions of these analyses are reproduced in package [Data Analyses vignette.](https://www.bioconductor.org/packages/devel/bioc/vignettes/recountmethylation/inst/doc/recountmethylation_data_analyses.html)
 
 # What's next
 
-I've developed a Snakemake workflow, called `recountmethylation_instance`, to allow any epigenetics researcher to create their own *de novo* data freeze, and to use automation to repeatedly ingest new samples into data compilations over time. This workflow features an improved and automated method to learn metadata from Regular Expression rules, and makes use of the [`recountmethylation.server`](https://github.com/metamaden/recountmethylation_server) (Python) and [`recountmethylation.pipeline`](https://github.com/metamaden/recountmethylation.pipeline) (R) resources to download, manager, harmonize, and compile public DNAm array data from either the HM450k or EPIC platform. This approach is more sustainable and useful than comprehensive data freezes, as researchers will be able to target their samples of interest and process the DNAm and metadata to their preferences.
+I'm developing a Snakemake workflow, called [`recountmethylation_instance`](https://github.com/metamaden/recountmethylation_instance), to allow any epigenetics researcher to create their own *de novo* data freezes. The resource additionally supports data synchronization, that is repeated ingest of new samples as they become available in GEO. This approach is more sustainable and useful than comprehensive data freezes, as researchers will be able to target their samples of interest and process the DNAm and metadata to their preferences.
+
+The `recountmethylation_instance` workflow features an improved and automated method to learn metadata from Regular Expression rules. To download and manage sample IDATs and experiment SOFT files from GEO, the workflow uses our [`recountmethylation.server`](https://github.com/metamaden/recountmethylation_server) Python library. To then harmonize and compile the DNAm array data and metadata into `h5` and `h5se` formats, our [`recountmethylation.pipeline`](https://github.com/metamaden/recountmethylation.pipeline) R resource is used. The workflow currently handles DNAm array data from either the HM450k or EPIC platform.
 
 * [`recountmethylation_instance`](https://github.com/metamaden/recountmethylation_instance) -- Snakemake workflow implementing the server and pipeline to produce the full data compilations
 
+# Citation
+
+* Sean K Maden, Reid F Thompson, Kasper D Hansen, Abhinav Nellore, *Human methylome variation across Infinium 450K data on the Gene Expression Omnibus*, NAR Genomics and Bioinformatics, Volume 3, Issue 2, June 2021, lqab025, [https://doi.org/10.1093/nargab/lqab025](https://doi.org/10.1093/nargab/lqab025)
