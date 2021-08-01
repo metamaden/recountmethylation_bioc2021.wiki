@@ -22,4 +22,6 @@ The `recountmethylation_instance` workflow features an improved and automated me
 
 * Sean K Maden, Reid F Thompson, Kasper D Hansen, Abhinav Nellore, *Human methylome variation across Infinium 450K data on the Gene Expression Omnibus*, NAR Genomics and Bioinformatics, Volume 3, Issue 2, June 2021, lqab025, [https://doi.org/10.1093/nargab/lqab025](https://doi.org/10.1093/nargab/lqab025)
 
+<img src="https://github.com/metamaden/recountmethylation_bioc2021/blob/main/images/remeth_hexsticker.jpg" alt="recountmethylation hexsticker" width="200"/>
+
 ![recountmethylation hexsticker](https://github.com/metamaden/recountmethylation_bioc2021/blob/main/images/remeth_hexsticker.jpg){width=50%}
