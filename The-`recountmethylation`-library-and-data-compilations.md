@@ -6,16 +6,6 @@ Support for compilation access takes the form of the `getdb` function set, which
 
 After deciding on your DNAm array platform of interest (e.g. either HM450k, EPIC, or both), you can decide which data compilation to download from the server ([*URL: https://recount.bio/data/*](https://recount.bio/data/)). The `recountmethylation` compilations include one of 2 types of data format; either `HDF5`/`h5` or `HDF5-SummarizedExperiment`/`h5se`. R/Bioconductor users should use the `h5se` objects, which use `DelayedArray` technology for rapid queries and caching. Non-R users should access `h5` dataset files with their `HDF5`-supporting library of choice. Next, determine whether you need the raw data or normalized data. The raw data includes red/green signals as `RGChannelSet`/`rg` objects, or the `MethylSet`/`gm` objects, whereas the normalized data includes the `GenomicRatioSet`/`gr` objects.
 
-# Data compilation history
-
-* Marmal-aid (2013) -- HM450k/HM27k dataset.
-
-* `recountmethylation`, March 2019 -- ~35,360 HM450k samples
-
-* `recountmethylation`, November 2020 -- ~62,000 samples, including ~51,000 HM450k and ~12,000 EPIC
-
-* NAR GAB -- versions of these analyses are reproduced in package [Data Analyses vignette.](https://www.bioconductor.org/packages/devel/bioc/vignettes/recountmethylation/inst/doc/recountmethylation_data_analyses.html)
-
 # What's next
 
 I'm developing a Snakemake workflow, called [`recountmethylation_instance`](https://github.com/metamaden/recountmethylation_instance), to allow any epigenetics researcher to create their own *de novo* data freezes. The resource additionally supports data synchronization, that is repeated ingest of new samples as they become available in GEO. This approach is more sustainable and useful than comprehensive data freezes, as researchers will be able to target their samples of interest and process the DNAm and metadata to their preferences.
