@@ -4,7 +4,7 @@
 
 * [*Product files page*](https://support.illumina.com/array/array_kits/infinium_humanmethylation450_beadchip_kit/downloads.html)
 
-# [*Platform manifest*](ftp://webdata2:webdata2@ussd-ftp.illumina.com/downloads/ProductFiles/HumanMethylation450/HumanMethylation450_15017482_v1-2.csv)
+* [*Platform manifest*](ftp://webdata2:webdata2@ussd-ftp.illumina.com/downloads/ProductFiles/HumanMethylation450/HumanMethylation450_15017482_v1-2.csv)
 
 # Official documentation for the Infinium MethylationEPIC BeadChip (EPIC) platform
 
