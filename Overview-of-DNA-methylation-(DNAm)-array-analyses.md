@@ -5,14 +5,6 @@
 
 Maramal-aid (Lowe & Rakyan 2013) -- maintained from 2013, an initial compilation combining HM27k and HM450k samples from GEO
 
-## Data structures of interest
-
-`HDF5` -- Hierarchical database format 5, technology provided by the [HDF group](https://www.hdfgroup.org/solutions/hdf5/)
-
-[`Summarized Experiment`](https://bioconductor.org/packages/release/bioc/html/SummarizedExperiment.html) -- multifaceted data structure for genomics & bioinformatics. The package page has an excellent introductory [vignette](https://bioconductor.org/packages/release/bioc/vignettes/SummarizedExperiment/inst/doc/SummarizedExperiment.html)
-
-[`DelayedArray`](https://bioconductor.org/packages/release/bioc/html/DelayedArray.html) -- technology for R environments, using caching with SE and HDF5 to limit memory footprints of large datasets, promote rapid queries, enable pipes between data sources, etc.
-
 * Note the package is being actively maintained -- [this presentation](https://bioconductor.org/packages/release/bioc/vignettes/DelayedArray/inst/doc/03-DelayedArray_HDF5Array_update.pdf) describes a recent update
 
 * See the [Bioc2020 workshop](https://www.youtube.com/watch?v=Ew_3RdtszBs) by Pete Hickey
