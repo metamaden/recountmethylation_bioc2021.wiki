@@ -24,7 +24,7 @@
 
 * [`FlowSorted.CordBloodCombined.450k`](https://bioconductor.org/packages/release/data/experiment/html/FlowSorted.CordBloodCombined.450k.html) -- Illumina 450k/EPIC data on FACS and MACS umbilical blood cells
 
-# Access full test `SummarizedExperiment` objects
+# Access example `SummarizedExperiment` objects
 
 * [`minfiData`](https://bioconductor.org/packages/release/data/experiment/html/minfiData.html) -- Example data for the Illumina Methylation 450k array
 
