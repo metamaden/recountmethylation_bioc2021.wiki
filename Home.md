@@ -4,7 +4,7 @@ This wiki provides backgrounds and links supporting the Bioc2021 workshop for `r
 
 * [*The `recountmethylation` library and data compilations*](https://github.com/metamaden/recountmethylation_bioc2021/wiki/The-%60recountmethylation%60-library-and-data-compilations) -- Description of the `recountmethylation` Bioconductor library and affiliated data compilations.
 
-* [*DNA methylation (DNAm) array platforms*](https://github.com/metamaden/recountmethylation_bioc2021/wiki/DNA-methylation-(DNAm)-array-platform-background) -- Background and links to Illumina's official descriptions, manifests, and other key info about the DNAm array platforms, HM450k and EPIC.
+* [*DNA methylation (DNAm) array platforms*](https://github.com/metamaden/recountmethylation_bioc2021/wiki/DNA-methylation-(DNAm)-array-platforms) -- Background and links to Illumina's official descriptions, manifests, and other key info about the DNAm array platforms, HM450k and EPIC.
 
 * [*Packages for DNAm array analyses*](https://github.com/metamaden/recountmethylation_bioc2021/wiki/Packages-for-DNAm-array-analyses) -- Links to key Bioconductor libraries/packages that support data compilations and analyses of those compilations.
 
