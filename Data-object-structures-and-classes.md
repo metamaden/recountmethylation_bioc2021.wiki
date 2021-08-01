@@ -1,6 +1,6 @@
 # Data structures
 
-* [`HDF5`](https://www.hdfgroup.org/solutions/hdf5/) -- File format and data software library, supported across many programming environments. In R, `HDF5` support is provided by the [`HDF5Array`](http://bioconductor.org/packages/release/bioc/html/HDF5Array.html) and [`rhdf5`](https://www.bioconductor.org/packages/release/bioc/html/rhdf5.html) libraries. In Python, `HDF5` support is provided by the [`h5py`](https://pypi.org/project/h5py/) library.
+* [`HDF5`](https://www.hdfgroup.org/solutions/hdf5/) -- File format and data software library, supported across many programming environments. `HDF5` support is provided by the [`HDF5Array`](http://bioconductor.org/packages/release/bioc/html/HDF5Array.html) and [`rhdf5`](https://www.bioconductor.org/packages/release/bioc/html/rhdf5.html) libraries for R users, and the [`h5py`](https://pypi.org/project/h5py/) library for Python users.
 
 # Object classes 
 
