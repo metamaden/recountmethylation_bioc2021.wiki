@@ -1,4 +1,4 @@
-This wiki provides backgrounds and links supporting the Bioc2021 workshop for `recountmethylation`. Inside, you can find key background and details about the DNA methylation (DNAm) array samples and platforms, data compilations, file types, and libraries that support DNAm array data compilations, downstream preprocessing, and key analyses.
+This wiki provides backgrounds and links supporting the Bioc2021 software demo/workshop for `recountmethylation`. Inside, you can find key background and details about the DNA methylation (DNAm) array samples and platforms, data compilations, file types, and libraries that support DNAm array data compilations, downstream preprocessing, and key analyses.
 
 # Wiki contents
 
