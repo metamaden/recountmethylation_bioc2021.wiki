@@ -2,7 +2,7 @@
 
 * [*The minfi User’s Guide*](https://bioconductor.org/packages/release/bioc/vignettes/minfi/inst/doc/minfi.html) -- (authors: Kasper D. Hansen and Jean-Phillipe Fortin) How to preprocess and analyze DNAm array data using the `minfi` library.
 
-* [*recountmethylation User’s Guide*](https://bioconductor.org/packages/release/bioc/vignettes/recountmethylation/inst/doc/recountmethylation_users_guide.html) -- (Author: Sean Maden) Summary of the content and use of the `recountmethylation` data compilations, including small examples and troubleshooting.
+* [*User’s Guide (`recountmethylation`)*](https://bioconductor.org/packages/release/bioc/vignettes/recountmethylation/inst/doc/recountmethylation_users_guide.html) -- (Author: Sean Maden) Summary of the content and use of the `recountmethylation` data compilations, including small examples and troubleshooting.
 
 * [*Data Analyses (`recountmethylation`)*](https://bioconductor.org/packages/release/bioc/vignettes/recountmethylation/inst/doc/recountmethylation_data_analyses.html) -- (Author: Sean Maden) Example analyses using compiled DNAm and harmonized sample metadata.
 
