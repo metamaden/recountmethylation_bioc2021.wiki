@@ -8,4 +8,4 @@
 
 * [`DelayedArray`](https://bioconductor.org/packages/release/bioc/html/DelayedArray.html) -- A unified framework for working transparently with on-disk and in-memory array-like datasets
 
-* [`HDF5Array`](https://bioconductor.org/packages/release/bioc/html/HDF5Array.html#since) -- HDF5 backend for DelayedArray objects
+* [`HDF5Array`](https://bioconductor.org/packages/release/bioc/html/HDF5Array.html#since) -- `HDF5` backend for `DelayedArray` objects
